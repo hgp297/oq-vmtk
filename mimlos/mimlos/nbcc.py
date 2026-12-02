@@ -696,6 +696,8 @@ def vs_nbcc_1965(row, seismic_hazard_params):
     # torsional irregularity, design computed torsional moment would
     # be doubled
 
+    # TODO: triangular building??
+
 def vs_nbcc_1970(row, seismic_hazard_params):
     '''
     Calculate the lateral force coefficient based on NBC1970, as outlined

@@ -163,6 +163,9 @@ class Inventory:
             .max()
         )
 
+        # TODO: read into Seismic Upgrade Case
+
+
         self.inventory_df["latest_seismic_upgrade_year"] = (
             years.reindex(self.inventory_df.index)
         )
