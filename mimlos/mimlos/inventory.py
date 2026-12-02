@@ -163,14 +163,32 @@ class Inventory:
             .max()
         )
 
-        # TODO: read into Seismic Upgrade Case
-
-
+        # read Seismic Upgrading Case
+        # if the case awards SQST score of 0.6 or more, consider it an effective seismic upgrade
         self.inventory_df["latest_seismic_upgrade_year"] = (
             years.reindex(self.inventory_df.index)
         )
 
-        self.inventory_df["effective_seismic_upgrade_yn"] = self.inventory_df["Comprehensive Seismic Upgrade (Y/N)"].fillna("No")
+        lfrs = self.inventory_df["LFRS"]
+        case = self.inventory_df["Seismic Upgrading Case"]
+
+        case_3_satisfies_sfrs = lfrs.apply(
+            lambda x: any(system in {"WLF-P9", "WLF", "WPB", "SMF", "SBF", "SLF", 
+                                     "SCW", "CSW", "PCW", "PCF1", "PCF2", "RML", "RMC"} for system in x)
+        )
+
+        is_case_1_2 = case.isin(["Case 1", "Case 2"])
+        is_case_1_2_3 = case.isin(["Case 1", "Case 2", "Case 3"])
+
+        self.inventory_df["effective_seismic_upgrade_yn"] = np.where(
+            (case_3_satisfies_sfrs & is_case_1_2_3) |
+            (~case_3_satisfies_sfrs & is_case_1_2),
+            "Yes",
+            "No",
+        )
+
+
+        # self.inventory_df["effective_seismic_upgrade_yn"] = self.inventory_df["Comprehensive Seismic Upgrade (Y/N)"].fillna("No")
 
         self.inventory_df["original_nbcc_year"] = (
             pd.to_numeric(
