@@ -3,6 +3,7 @@ __pycache__/
 
 # demo outputs
 *.gif
+outputs/
 
 # report figures
 report_figures
