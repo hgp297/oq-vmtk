@@ -46,7 +46,7 @@ dependencies = [
     "notebook>=7.0",
     "pyproj~=3.7.2",
     "numpy~=2.4.0",
-    "scipy~=1.17",
+    "scipy",
     "pandas~=2.2",
     "h5py>=3.13",
     "matplotlib~=3.10",
@@ -55,7 +55,8 @@ dependencies = [
     "statsmodels~=0.14",
     "pydantic~=2.10",
     "pelicun >= 3.9",
-    "atc138 >= 1.4",
+    "atc138 >= 1.4",	
+    "scikit-learn",
     "openpyxl"
 ]
 

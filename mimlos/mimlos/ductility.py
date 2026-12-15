@@ -30,6 +30,7 @@ SEG_TO_FEMA_TYPOLOGY = {
     "CFS2": "S3",
 }
 
+# TODO: re-source this into a data table
 def get_p695_ductility():
     '''
     use the following to get a 2025 value
