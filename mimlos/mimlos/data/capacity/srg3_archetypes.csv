@@ -1,0 +1,2 @@
+archetype_name,n_stories,material,system_type,strength_level,normalized_strength_pct,code_level,overstrength,normalized_strength,period,yield_drift_pct,ultimate_drift_pct,system_family
+W-1_blockedOSB_plywood,1,wood,Wall,,,pre-code,,,,1,3,wall_wood

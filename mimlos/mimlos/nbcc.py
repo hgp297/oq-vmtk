@@ -102,7 +102,7 @@ def determine_period(row):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     Returns
@@ -110,7 +110,7 @@ def determine_period(row):
         (list, list) first two periods in the n-s and e-w directions
 
     '''
-    number_of_stories = int(row["Floors Above Grade"])
+    number_of_stories = int(row["n_stories"])
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
     lfrs_ns = row["Seismic Force Resisting System in the North-South Direction"]
     lfrs_ew = row["Seismic Force Resisting System in the East-West Direction"]
@@ -150,7 +150,7 @@ def determine_seismic_W_nbcc(row):
         modern-classification of the e-w lateral force resisting system in the 
         NRC Seismic Evaluation Guidelines typologies
     
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row["Ground Floor Plan Area (sq.m.)"]: numeric
@@ -172,7 +172,7 @@ def determine_seismic_W_nbcc(row):
 
     '''
 
-    number_of_stories = int(row["Floors Above Grade"])
+    number_of_stories = int(row["n_stories"])
     lfrs_ns = row["Seismic Force Resisting System in the North-South Direction"]
     lfrs_ew = row["Seismic Force Resisting System in the East-West Direction"]
     roof_system = row["Roof System"]
@@ -221,7 +221,7 @@ def determine_content_weight(row):
         modern-classification of the e-w lateral force resisting system in the 
         NRC Seismic Evaluation Guidelines typologies
     
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row["Ground Floor Plan Area (sq.m.)"]: numeric
@@ -243,7 +243,7 @@ def determine_content_weight(row):
 
     '''
 
-    number_of_stories = int(row["Floors Above Grade"])
+    number_of_stories = int(row["n_stories"])
     lfrs_ns = row["Seismic Force Resisting System in the North-South Direction"]
     lfrs_ew = row["Seismic Force Resisting System in the East-West Direction"]
     occupancy_type = row["Occupancy Type"]
@@ -514,7 +514,7 @@ def vs_nbcc_1953(row, seismic_hazard_params):
         modern-classification of the e-w lateral force resisting system in the 
         NRC Seismic Evaluation Guidelines typologies
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     seismic_hazard_params: dict
@@ -541,7 +541,7 @@ def vs_nbcc_1953(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     lfrs_ns = row["Seismic Force Resisting System in the North-South Direction"]
     lfrs_ew = row["Seismic Force Resisting System in the East-West Direction"]
     
@@ -612,7 +612,7 @@ def vs_nbcc_1965(row, seismic_hazard_params):
         modern-classification of the e-w lateral force resisting system in the 
         NRC Seismic Evaluation Guidelines typologies
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -641,7 +641,7 @@ def vs_nbcc_1965(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     lfrs_ns = row["Seismic Force Resisting System in the North-South Direction"]
@@ -731,7 +731,7 @@ def vs_nbcc_1970(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -760,7 +760,7 @@ def vs_nbcc_1970(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     plan_area = row["Ground Floor Plan Area (sq.m.)"]*units.m2
@@ -885,7 +885,7 @@ def vs_nbcc_1975(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -917,7 +917,7 @@ def vs_nbcc_1975(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     plan_area = row["Ground Floor Plan Area (sq.m.)"]*units.m2
@@ -1044,7 +1044,7 @@ def vs_nbcc_1985(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -1070,7 +1070,7 @@ def vs_nbcc_1985(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     plan_area = row["Ground Floor Plan Area (sq.m.)"]*units.m2
@@ -1223,7 +1223,7 @@ def vs_nbcc_1990(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -1248,7 +1248,7 @@ def vs_nbcc_1990(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     plan_area = row["Ground Floor Plan Area (sq.m.)"]*units.m2
@@ -1411,7 +1411,7 @@ def vs_nbcc_1995(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -1436,7 +1436,7 @@ def vs_nbcc_1995(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     plan_area = row["Ground Floor Plan Area (sq.m.)"]*units.m2
@@ -1596,7 +1596,7 @@ def vs_nbcc_2005(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -1619,7 +1619,7 @@ def vs_nbcc_2005(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
@@ -1771,7 +1771,7 @@ def vs_nbcc_2010(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -1794,7 +1794,7 @@ def vs_nbcc_2010(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
@@ -1947,7 +1947,7 @@ def vs_nbcc_2015(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -1970,7 +1970,7 @@ def vs_nbcc_2015(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
@@ -2190,7 +2190,7 @@ def vs_nbcc_2020(row, seismic_hazard_params):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -2213,7 +2213,7 @@ def vs_nbcc_2020(row, seismic_hazard_params):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
@@ -2400,7 +2400,7 @@ def vs_nbcc_2025(row, seismic_hazard_params, historical_mode=False):
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row['"Original" Building Importance Factor Ie']
@@ -2426,7 +2426,7 @@ def vs_nbcc_2025(row, seismic_hazard_params, historical_mode=False):
     vs_ew: float
         Lateral force coefficient in the e-w
     '''
-    number_of_stories = row["Floors Above Grade"]
+    number_of_stories = row["n_stories"]
     importance_factor = row['"Original" Building Importance Factor Ie']
     site_class = row["Site Class"]
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
@@ -2819,7 +2819,7 @@ def distribute_story_shear(row,
     row["Building Height (Total Height Above Ground (m) to Roof Slab)"]: numeric
         Building height in metres. If not provided, will be estimated with 3.5m stories. 
 
-    row["Floors Above Grade"]: numeric
+    row["n_stories"]: numeric
         number of stories above grade
 
     row[shear_field]: tuple
@@ -2834,7 +2834,7 @@ def distribute_story_shear(row,
 
     '''
     vs_ns, vs_ew = row[shear_field]
-    number_of_stories = int(row["Floors Above Grade"])
+    number_of_stories = int(row["n_stories"])
     bldg_height = row["Building Height (Total Height Above Ground (m) to Roof Slab)"]*units.m
     lfrs_ns = row["Seismic Force Resisting System in the North-South Direction"]
     lfrs_ew = row["Seismic Force Resisting System in the East-West Direction"]

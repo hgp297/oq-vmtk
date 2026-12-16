@@ -1,6 +1,8 @@
 """
 Hybrid yield-drift model:  log(theta_y) = log(theta_prior) + deviation
 
+Estimate is performed for a SDOF structure with building height
+
   theta_prior : Priestley-type mechanics estimate (system, geometry, f_y)
   deviation   : b0[system] + b1*log(Vy/W) + b2*log(H) + b3[code_level] + eps
                 fit with sklearn Ridge inside a Pipeline, alpha chosen by
@@ -9,10 +11,10 @@ Hybrid yield-drift model:  log(theta_y) = log(theta_prior) + deviation
                 are one-hot columns scaled up (x SYS_SCALE) so their effective
                 ridge penalty is ~0 and they absorb prior bias.
 
-Fit columns (database):   system_family, code_level, num_stories,
+Fit columns (database):   system_family, code_level, n_stories,
                           normalized_strength (taken as Vy/W), yield_drift_pct,
                           archetype_name (only used for grouped CV)
-Predict columns (inventory): system_family, code_level, num_stories,
+Predict columns (inventory): system_family, code_level, n_stories,
                           normalized_strength (Vy/W), period (code T, optional)
 Optional in both: height_m, wall_length_m
 """
@@ -82,8 +84,8 @@ SEG_TYPOLOGY_TO_FAMILIES = {
 def heights(df: pd.DataFrame) -> pd.Series:
     if "height_m" in df:
         h = df["height_m"].astype(float)
-        return h.fillna(df["num_stories"] * STOREY_H)
-    return df["num_stories"].astype(float) * STOREY_H
+        return h.fillna(df["n_stories"] * STOREY_H)
+    return df["n_stories"].astype(float) * STOREY_H
 
 
 # TODO: feed LFRS width here
@@ -191,7 +193,7 @@ class YieldDriftModel:
 
         Please see demos/cov_refm/reference/arup_ubc_archetypes.csv for formatting.
 
-        Required columns (database):   system_family, code_level, num_stories,
+        Required columns (database):   system_family, code_level, n_stories,
                           normalized_strength (taken as Vy/W), yield_drift_pct,
                           archetype_name (only used for grouped CV)
         '''
@@ -249,7 +251,7 @@ class YieldDriftModel:
         '''
         Predict yield drift (and statistics) of the inventory. 
 
-        Required columns (inventory): system_family, code_level, num_stories,
+        Required columns (inventory): system_family, code_level, n_stories,
                           normalized_strength (Vy/W), period (code T, optional)
                           
         '''
@@ -270,18 +272,18 @@ class YieldDriftModel:
         th = np.exp(self.est_.predict(inv))             # median, fraction
         H = heights(inv).to_numpy()
         out = pd.DataFrame(index=inv.index)
-        out["theta_prior_pct"] = prior * 100
-        out["theta_y_pct"] = th * 100
-        out["theta_y_16_pct"] = th * np.exp(-s_tot) * 100
-        out["theta_y_84_pct"] = th * np.exp(s_tot) * 100
-        out["beta_ln"] = s_tot
-        out["delta_y_roof_m"] = th * H
+        out["hybrid_theta_y_prior"] = prior 
+        out["hybrid_theta_y"] = th 
+        # out["hybrid_theta_y_16"] = th * np.exp(-s_tot) 
+        out["hybrid_theta_y_84"] = th * np.exp(s_tot) 
+        out["hybrid_theta_y_beta_ln"] = s_tot
+        # out["delta_y_roof_m"] = th * H
 
         # implied SDOF yield period: Delta_sdof / a_y, a_y = (Vy/W) g
         # TODO: check the Ty_implied equation
         a_y = inv["normalized_strength"].to_numpy() * G
-        out["T_y_implied"] = 2 * np.pi * np.sqrt(EFF_H_RATIO * th * H / a_y)
-        out["k_over_W"] = inv["normalized_strength"].to_numpy() / (th * H * EFF_H_RATIO)
+        out["T_y_hybrid"] = 2 * np.pi * np.sqrt(EFF_H_RATIO * th * H / a_y)
+        # out["k_over_W"] = inv["normalized_strength"].to_numpy() / (th * H * EFF_H_RATIO)
         return out
 
 
@@ -302,7 +304,7 @@ class YieldDriftModel:
 #                             "Steel Braced frame": 0.4}[sysname] * rng.lognormal(0, 0.2)
 #                     for c in ["Pre-code", "First-code", "Moderate-code", "Benchmark-code"]:
 #                         rows.append(dict(archetype_name=f"{sysname[:2]}_{n}_{s}_{c}",
-#                                          num_stories=n, system_type=sysname,
+#                                          n_stories=n, system_type=sysname,
 #                                          code_level=c, normalized_strength=s,
 #                                          period=0.1 * n ** 0.9, yield_drift_pct=base))
 #         db = pd.DataFrame(rows)
@@ -312,7 +314,7 @@ class YieldDriftModel:
 #           f"CV rmse(ln)={m.cv_rmse_:.2f}")
 #     print(m.coefficients().round(3), "\n")
 
-#     inv = pd.DataFrame({"num_stories": [2, 6], "system_type": ["Moment frame (RC)"] * 2,
+#     inv = pd.DataFrame({"n_stories": [2, 6], "system_type": ["Moment frame (RC)"] * 2,
 #                         "code_level": ["Pre-code", "Benchmark-code"],
 #                         "normalized_strength": [0.12, 0.25], "period": [0.99, 0.60]})
 #     print(m.predict(inv).round(3).T)

@@ -5,9 +5,10 @@ from . import nbcc
 from openquake.vmtk.units import units
 from . import ductility
 from . import nmfs
+from . import ml
 
 DESIGN_HAZARD_PATH = Path(__file__).resolve().parent / "data" / "hazard" / "design"
-
+CAPACITY_DATA_PATH = Path(__file__).resolve().parent / "data" / "capacity" 
 
 class Inventory:
     """
@@ -214,7 +215,6 @@ class Inventory:
 
 
         '''
-        # self.inventory_df = self.inventory_df.astype({'Floors Above Grade': int, 'Floors Below Grade': int})
         self.inventory_df['LFRS'] = list(zip(self.inventory_df['Seismic Force Resisting System in the North-South Direction'], 
                                              self.inventory_df['Seismic Force Resisting System in the East-West Direction']))
         
@@ -224,6 +224,7 @@ class Inventory:
             "Building Height (Total Height Above Ground (m) to Roof Slab)"
         ]
         floors = self.inventory_df["Floors Above Grade"].astype(int)
+        self.inventory_df["n_stories"] = self.inventory_df["Floors Above Grade"].astype(int).values
 
         self.inventory_df["h_j"] = [
             np.full(
@@ -235,16 +236,6 @@ class Inventory:
 
         self.inventory_df["H_n"] = self.inventory_df["h_j"].map(sum)
 
-
-    def estimate_Vs(self):
-        '''
-        Estimate the lateral strength of the building by using the 
-        static lateral base shear estimate of the code at the time 
-        of the construction or latest upgrade of the building.
-
-
-        '''
-
         # clean upgrade year column
         self.latest_seismic_upgrade_year()
 
@@ -255,7 +246,20 @@ class Inventory:
             self.inventory_df["effective_seismic_upgrade_yn"]
         )
 
-        # self.inventory_df['Floors Above Grade'] = self.inventory_df['Floors Above Grade'].astype(int)
+        # determine code level for each lfrs per direction
+        self.determine_code_level()
+
+
+    def estimate_Vs(self):
+        '''
+        Estimate the lateral strength of the building by using the 
+        static lateral base shear estimate of the code at the time 
+        of the construction or latest upgrade of the building.
+
+
+        '''
+
+        # self.inventory_df['n_stories'] = self.inventory_df['n_stories'].astype(int)
 
         # determine fundamental periods
         self.inventory_df['T_n'] = self.inventory_df.apply(
@@ -339,17 +343,7 @@ class Inventory:
         self.inventory_df['Vd_distributed_SEG_adjusted_NBCC_factored_Ve'] = self.inventory_df.apply(
             nbcc.distribute_story_shear, axis=1
         )
-
-    def estimate_capacities(self):
-        '''
-        Estimate the strength and displacement capacities of the building
-        using the code-level and typology of the building, along with
-        the original design strength.
-
-        These values are reference values (_y, _u, _p, _pc) that are fed into 
-        custom capacity curve builders, which may further modify them to match
-        a desired capacity curve.
-        '''
+        
         self.inventory_df['Vdj_story_design_shear'] = self.inventory_df['Vd_distributed_SEG_adjusted_NBCC_factored_Ve'].copy()
         # self.inventory_df['Vyj_story_yield_shear'] = [tuple(x * y for x, y in zip(t1, t2)) 
         #                             for t1, t2 in zip(
@@ -381,6 +375,72 @@ class Inventory:
                 self.inventory_df["W_nbcc_x_kN"],
             )]
 
+    def estimate_yield_period_bayesian(self):
+
+        # here, hijack the procedure
+
+        # prepare the existing inventory 
+        fit_input_df = self.inventory_df.copy()
+        assert 'Vyj_story_yield_shear' in fit_input_df, "Yield shear has not been calculated yet."
+        fit_input_df['Vy/W'] = [ (V_j[0][0], V_j[1][0])
+            for V_j in fit_input_df["Vyj_story_yield_shear"]]
+
+        fit_input_df = fit_input_df.rename(columns={
+            'LFRS': 'system',
+            'code_level_single': 'code_level',
+            'Vy/W': 'normalized_strength',
+        })
+
+        fit_result_df = self.predict_yield_drift_hybrid(fit_input_df)
+        self.inventory_df = pd.concat([
+            self.inventory_df, fit_result_df
+        ], axis=1)
+
+    def predict_yield_drift_hybrid(self, df):
+        # fit one-time ubc database
+        ubc_db = pd.read_csv(
+            CAPACITY_DATA_PATH / 'arup_ubc_archetypes.csv')
+        ubc_db['code_level'] = ubc_db['code_level'].map({
+            'Pre-code': 'pre-code',
+            'First-code': 'low-code',
+            'Moderate-code': 'moderate-code',
+            'Benchmark-code': 'high-code'
+        })
+        self.yield_mdl = ml.YieldDriftModel().fit(ubc_db)
+
+        df_ns = pd.DataFrame({
+            "system": df["system"].str[0],
+            "code_level": df["code_level"].str[0],
+            "n_stories": df["n_stories"],
+            "normalized_strength": df["normalized_strength"].str[0],
+        }, index=df.index)
+
+        df_ew = pd.DataFrame({
+            "system": df["system"].str[1],
+            "code_level": df["code_level"].str[1],
+            "n_stories": df["n_stories"],
+            "normalized_strength": df["normalized_strength"].str[1],
+        }, index=df.index)
+
+        fit_result_ns = self.yield_mdl.predict(df_ns)
+        fit_result_ew = self.yield_mdl.predict(df_ew)
+
+        return pd.DataFrame({
+            col: list(zip(fit_result_ns[col], fit_result_ew[col]))
+            for col in fit_result_ns.columns
+        }, index=df.index)
+
+
+    def estimate_capacities(self):
+        '''
+        Estimate the strength and displacement capacities of the building
+        using the code-level and typology of the building, along with
+        the original design strength.
+
+        These values are reference values (_y, _u, _p, _pc) that are fed into 
+        custom capacity curve builders, which may further modify them to match
+        a desired capacity curve.
+        '''
 
         # calculate shear stiffness in each direction
         self.inventory_df["GA_building_shear_stiffness_kN"] = [
@@ -405,8 +465,9 @@ class Inventory:
                 nmfs.determine_sdof_stiffness(int(nst), T_eff[1], m_0),
             )
             for nst, T_eff, m_0 in zip(
-                self.inventory_df["Floors Above Grade"],
-                self.inventory_df["T_secant"],
+                self.inventory_df["n_stories"],
+                # self.inventory_df["T_secant"],
+                self.inventory_df["T_y_hybrid"],
                 self.inventory_df["m0_redistributed"],
             )
         ]
@@ -595,8 +656,8 @@ class Inventory:
 
         # m0 is mass redistributed s.t. total mass stays the same
         # but roof has 75% of floor mass
-        self.inventory_df['m0_redistributed'] = np.where(self.inventory_df['Floors Above Grade'] > 1,
-                                                         self.inventory_df['total_mass_tonne'] /(self.inventory_df['Floors Above Grade'] - 1 + 0.75),
+        self.inventory_df['m0_redistributed'] = np.where(self.inventory_df['n_stories'] > 1,
+                                                         self.inventory_df['total_mass_tonne'] /(self.inventory_df['n_stories'] - 1 + 0.75),
                                                          self.inventory_df['total_mass_tonne'])
         
         self.inventory_df['W_nbcc_x_kN'] = self.inventory_df.apply(
@@ -694,9 +755,6 @@ class Inventory:
         ductility factor mu
         ratio of ultimate displacement to lambda * yield displacement
         '''
-        
-        # determine code level for each lfrs per direction
-        self.determine_code_level()
 
         lfrs_ns = self.inventory_df["Seismic Force Resisting System in the North-South Direction"]
         lfrs_ew = self.inventory_df["Seismic Force Resisting System in the East-West Direction"]
@@ -706,9 +764,9 @@ class Inventory:
         fema_ew_stem = lfrs_ew.map(ductility.SEG_TO_FEMA_TYPOLOGY)
 
         height_conditions = [
-            (self.inventory_df['Floors Above Grade'] < 4),
-            (self.inventory_df['Floors Above Grade'] < 7) & (self.inventory_df['Floors Above Grade'] >= 4),
-            (self.inventory_df['Floors Above Grade'] > 7),
+            (self.inventory_df['n_stories'] < 4),
+            (self.inventory_df['n_stories'] < 7) & (self.inventory_df['n_stories'] >= 4),
+            (self.inventory_df['n_stories'] > 7),
         ]
 
         height_archetypes = ['L', 'M', 'H']
@@ -818,7 +876,7 @@ class Inventory:
             in zip(self.inventory_df["effective_nbcc_year"], 
                     self.inventory_df["code_level"], 
                     self.inventory_df["LFRS"],
-                    self.inventory_df["Floors Above Grade"])
+                    self.inventory_df["n_stories"])
         ]
 
         
@@ -852,7 +910,7 @@ class Inventory:
 
             for sfrs, nst, Ro_hist in zip(
                 self.inventory_df['LFRS'], 
-                self.inventory_df['Floors Above Grade'],
+                self.inventory_df['n_stories'],
                 self.inventory_df['SEG_total_yield_overstrength']
                 )]
         
@@ -864,7 +922,7 @@ class Inventory:
 
             for sfrs, nst, cdlvl, Rd_cur, Rd_hist in zip(
                 self.inventory_df['LFRS'], 
-                self.inventory_df['Floors Above Grade'],
+                self.inventory_df['n_stories'],
                 self.inventory_df['code_level'],
                 self.inventory_df['Rd_2025'],
                 self.inventory_df['Rd_SEG'])]
@@ -877,7 +935,7 @@ class Inventory:
 
             for sfrs, nst, cdlvl, Rd_cur, Rd_hist in zip(
                 self.inventory_df['LFRS'], 
-                self.inventory_df['Floors Above Grade'],
+                self.inventory_df['n_stories'],
                 self.inventory_df['code_level'],
                 self.inventory_df['Rd_2025'],
                 self.inventory_df['Rd_SEG'])]
@@ -890,7 +948,7 @@ class Inventory:
     
                 for sfrs, nst in zip(
                     self.inventory_df['LFRS'], 
-                    self.inventory_df['Floors Above Grade']
+                    self.inventory_df['n_stories']
                     )]
             
 

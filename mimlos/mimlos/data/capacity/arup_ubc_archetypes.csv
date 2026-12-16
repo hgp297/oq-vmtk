@@ -1,4 +1,4 @@
-archetype_name,num_stories,material,system_type,strength_level,normalized_strength_pct,code_level,overstrength,normalized_strength,period,yield_drift_pct,ultimate_drift_pct,system_family
+archetype_name,n_stories,material,system_type,strength_level,normalized_strength_pct,code_level,overstrength,normalized_strength,period,yield_drift_pct,ultimate_drift_pct,system_family
 rc_mf_2story_lowS_preCode,2,Concrete,Moment frame (RC),low,12,Pre-code,1.4,0.12,0.99,0.49,1,mf_rc
 rc_mf_2story_lowS_lowCode,2,Concrete,Moment frame (RC),low,12,First-code,1.4,0.12,0.99,0.49,1,mf_rc
 rc_mf_2story_lowS_medCode,2,Concrete,Moment frame (RC),low,12,Moderate-code,1.4,0.12,0.99,0.49,3.3,mf_rc
