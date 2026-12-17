@@ -375,7 +375,7 @@ class Inventory:
                 self.inventory_df["W_nbcc_x_kN"],
             )]
 
-    def estimate_yield_period_bayesian(self):
+    def calibrate_yield_period(self):
 
         # here, hijack the procedure
 
@@ -406,7 +406,13 @@ class Inventory:
             'Moderate-code': 'moderate-code',
             'Benchmark-code': 'high-code'
         })
-        self.yield_mdl = ml.YieldDriftModel().fit(ubc_db)
+        # combine with srg database
+        srg_db = pd.read_csv(
+            CAPACITY_DATA_PATH / 'srg3_archetypes.csv')
+
+        yield_db = pd.concat([ubc_db, srg_db], axis=0)
+        self.yield_mdl = ml.YieldDriftModel().fit(yield_db)
+
 
         df_ns = pd.DataFrame({
             "system": df["system"].str[0],

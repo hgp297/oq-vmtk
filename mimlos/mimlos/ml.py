@@ -31,7 +31,6 @@ from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardSc
 G = 9.81
 STOREY_H = 3.5            # m, used wherever height_m is missing
 EFF_H_RATIO = 0.7         # effective height / H for SDOF displacement
-CRACK_K = 0.45            # secant/initial stiffness, for T consistency check
 MIN_SIGMA = 0.25          # floor on lognormal dispersion
 SYS_SCALE = 1e3           # scales system dummies -> effectively unpenalised
 ALPHAS = (0.1, 0.3, 1, 3, 10, 30) # ridge regression cv list
@@ -55,7 +54,7 @@ WOOD_FRAME_DRIFT = 0.010    # post-and-beam / braced / light-frame without walls
 
 
 FAMILIES = ["mf_rc", "wall_rc", "wall_masonry", "bf_steel", "mf_steel",
-            "wall_wood", "frame_wood", "other"]
+            "wall_wood", "frame_wood", "other", "wall_infill"]
 
 SEG_TYPOLOGY_TO_FAMILIES = {
     "WLF-P9": "wall_wood",
@@ -65,10 +64,10 @@ SEG_TYPOLOGY_TO_FAMILIES = {
     "SBF": "bf_steel",
     "SLF": "mf_steel", # TODO: check this default
     "SCW": "wall_rc",
-    "SIW": "wall_masonry",
+    "SIW": "wall_infill",
     "CMF": "mf_rc",
     "CSW": "wall_rc",
-    "CIW": "wall_masonry",
+    "CIW": "wall_infill",
     "PCW": "wall_rc",
     "PCF1": "wall_rc",
     "PCF2": "mf_rc",
@@ -104,6 +103,7 @@ def prior_drift(df: pd.DataFrame) -> np.ndarray:
     CMF: Priestley equation for RC frames (from book)
     SMF: Priestley equation for steel frames (from book)
     SBF: Similar format as Priestley, but home-cooked geometric estimate conversion of brace extension to lateral drift
+        SRG3 supports the above
     CSW: Priestley equation for cantilever walls (from wall paper)
     RMC: Priestley equation for cantilever walls, readapted with masonry equation
     WLF: Fixed, estimate

@@ -1,2 +1,965 @@
-archetype_name,n_stories,material,system_type,strength_level,normalized_strength_pct,code_level,overstrength,normalized_strength,period,yield_drift_pct,ultimate_drift_pct,system_family
-W-1_blockedOSB_plywood,1,wood,Wall,,,pre-code,,,,1,3,wall_wood
+archetype_name,n_stories,material,system_type,normalized_strength_pct,code_level,overstrength,normalized_strength,period,yield_drift_pct,ultimate_drift,system_family
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),10.0,high-code,,0.1,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),10.0,high-code,,0.1,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),10.0,high-code,,0.1,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),10.0,high-code,,0.1,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),9.4,high-code,,0.094,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),9.4,high-code,,0.094,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),9.4,high-code,,0.094,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),9.4,high-code,,0.094,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),8.2,high-code,,0.08199999999999999,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),8.2,high-code,,0.08199999999999999,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),8.2,high-code,,0.08199999999999999,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),8.2,high-code,,0.08199999999999999,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),11.4,high-code,,0.114,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),11.4,high-code,,0.114,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),11.4,high-code,,0.114,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),11.4,high-code,,0.114,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),16.7,high-code,,0.16699999999999998,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),16.7,high-code,,0.16699999999999998,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),16.7,high-code,,0.16699999999999998,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),16.7,high-code,,0.16699999999999998,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),27.8,high-code,,0.278,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),27.8,high-code,,0.278,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),27.8,high-code,,0.278,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),27.8,high-code,,0.278,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,1.0,concrete,Moment frame (RC),21.9,high-code,,0.21899999999999997,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,2.0,concrete,Moment frame (RC),21.9,high-code,,0.21899999999999997,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,3.0,concrete,Moment frame (RC),21.9,high-code,,0.21899999999999997,,1.0,4.0,mf_rc
+C-1_ductile_rcmf,4.0,concrete,Moment frame (RC),21.9,high-code,,0.21899999999999997,,1.0,4.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),10.0,moderate-code,,0.1,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),10.0,moderate-code,,0.1,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),10.0,moderate-code,,0.1,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),10.0,moderate-code,,0.1,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),12.0,moderate-code,,0.12,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),12.0,moderate-code,,0.12,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),12.0,moderate-code,,0.12,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),12.0,moderate-code,,0.12,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),15.1,moderate-code,,0.151,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),15.1,moderate-code,,0.151,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),15.1,moderate-code,,0.151,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),15.1,moderate-code,,0.151,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),22.1,moderate-code,,0.221,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),22.1,moderate-code,,0.221,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),22.1,moderate-code,,0.221,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),22.1,moderate-code,,0.221,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),28.3,moderate-code,,0.28300000000000003,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),28.3,moderate-code,,0.28300000000000003,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),28.3,moderate-code,,0.28300000000000003,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),28.3,moderate-code,,0.28300000000000003,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),44.0,moderate-code,,0.44,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),44.0,moderate-code,,0.44,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),44.0,moderate-code,,0.44,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),44.0,moderate-code,,0.44,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,1.0,concrete,Moment frame (RC),42.6,moderate-code,,0.426,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,2.0,concrete,Moment frame (RC),42.6,moderate-code,,0.426,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,3.0,concrete,Moment frame (RC),42.6,moderate-code,,0.426,,1.0,3.0,mf_rc
+C-2_moderate_rcmf,4.0,concrete,Moment frame (RC),42.6,moderate-code,,0.426,,1.0,3.0,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),10.0,pre-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),10.0,pre-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),10.0,pre-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),10.0,pre-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),73.8,pre-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),73.8,pre-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),73.8,pre-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),73.8,pre-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),53.9,pre-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),53.9,pre-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),53.9,pre-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),53.9,pre-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),59.4,pre-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),59.4,pre-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),59.4,pre-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),59.4,pre-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),74.2,pre-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),74.2,pre-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),74.2,pre-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),74.2,pre-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),96.1,pre-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),96.1,pre-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),96.1,pre-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),96.1,pre-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),114.6,pre-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),114.6,pre-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),114.6,pre-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),114.6,pre-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),10.0,low-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),10.0,low-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),10.0,low-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),10.0,low-code,,0.1,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),73.8,low-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),73.8,low-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),73.8,low-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),73.8,low-code,,0.738,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),53.9,low-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),53.9,low-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),53.9,low-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),53.9,low-code,,0.539,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),59.4,low-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),59.4,low-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),59.4,low-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),59.4,low-code,,0.594,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),74.2,low-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),74.2,low-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),74.2,low-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),74.2,low-code,,0.742,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),96.1,low-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),96.1,low-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),96.1,low-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),96.1,low-code,,0.961,,0.5,0.75,mf_rc
+C-3_low_rcmf,1.0,concrete,Moment frame (RC),114.6,low-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,2.0,concrete,Moment frame (RC),114.6,low-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,3.0,concrete,Moment frame (RC),114.6,low-code,,1.146,,0.5,0.75,mf_rc
+C-3_low_rcmf,4.0,concrete,Moment frame (RC),114.6,low-code,,1.146,,0.5,0.75,mf_rc
+C-4_squat_rcwall,1.0,concrete,Wall,10.0,pre-code,,0.1,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,17.6,pre-code,,0.17600000000000002,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,21.4,pre-code,,0.214,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,39.6,pre-code,,0.396,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,35.1,pre-code,,0.35100000000000003,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,48.7,pre-code,,0.48700000000000004,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,76.4,pre-code,,0.764,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,10.0,low-code,,0.1,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,17.6,low-code,,0.17600000000000002,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,21.4,low-code,,0.214,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,39.6,low-code,,0.396,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,35.1,low-code,,0.35100000000000003,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,48.7,low-code,,0.48700000000000004,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,76.4,low-code,,0.764,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,10.0,moderate-code,,0.1,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,17.6,moderate-code,,0.17600000000000002,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,21.4,moderate-code,,0.214,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,39.6,moderate-code,,0.396,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,35.1,moderate-code,,0.35100000000000003,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,48.7,moderate-code,,0.48700000000000004,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,76.4,moderate-code,,0.764,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,10.0,high-code,,0.1,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,17.6,high-code,,0.17600000000000002,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,21.4,high-code,,0.214,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,39.6,high-code,,0.396,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,35.1,high-code,,0.35100000000000003,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,48.7,high-code,,0.48700000000000004,,0.1,1.0,wall_rc
+C-4_squat_rcwall,1.0,concrete,Wall,76.4,high-code,,0.764,,0.1,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,10.0,pre-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,10.0,pre-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,19.4,pre-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,19.4,pre-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,24.0,pre-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,24.0,pre-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.6,pre-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.6,pre-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.2,pre-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.2,pre-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,54.6,pre-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,54.6,pre-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,76.4,pre-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,76.4,pre-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,10.0,low-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,10.0,low-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,19.4,low-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,19.4,low-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,24.0,low-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,24.0,low-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.6,low-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.6,low-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.2,low-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.2,low-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,54.6,low-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,54.6,low-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,76.4,low-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,76.4,low-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,10.0,moderate-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,10.0,moderate-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,19.4,moderate-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,19.4,moderate-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,24.0,moderate-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,24.0,moderate-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.6,moderate-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.6,moderate-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.2,moderate-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.2,moderate-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,54.6,moderate-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,54.6,moderate-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,76.4,moderate-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,76.4,moderate-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,10.0,high-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,10.0,high-code,,0.1,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,19.4,high-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,19.4,high-code,,0.19399999999999998,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,24.0,high-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,24.0,high-code,,0.24,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.6,high-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.6,high-code,,0.396,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,39.2,high-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,39.2,high-code,,0.392,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,54.6,high-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,54.6,high-code,,0.546,,0.25,1.0,wall_rc
+C-5_shear_rcwall,1.0,concrete,Wall,76.4,high-code,,0.764,,0.25,1.0,wall_rc
+C-5_shear_rcwall,2.0,concrete,Wall,76.4,high-code,,0.764,,0.25,1.0,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,10.0,moderate-code,,0.1,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,10.0,moderate-code,,0.1,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,15.9,moderate-code,,0.159,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,15.9,moderate-code,,0.159,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,19.4,moderate-code,,0.19399999999999998,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,19.4,moderate-code,,0.19399999999999998,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,27.6,moderate-code,,0.276,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,27.6,moderate-code,,0.276,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,32.8,moderate-code,,0.32799999999999996,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,32.8,moderate-code,,0.32799999999999996,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,47.4,moderate-code,,0.474,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,47.4,moderate-code,,0.474,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,53.2,moderate-code,,0.532,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,53.2,moderate-code,,0.532,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,10.0,high-code,,0.1,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,10.0,high-code,,0.1,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,15.9,high-code,,0.159,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,15.9,high-code,,0.159,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,19.4,high-code,,0.19399999999999998,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,19.4,high-code,,0.19399999999999998,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,27.6,high-code,,0.276,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,27.6,high-code,,0.276,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,32.8,high-code,,0.32799999999999996,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,32.8,high-code,,0.32799999999999996,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,47.4,high-code,,0.474,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,47.4,high-code,,0.474,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,3.0,concrete,Wall,53.2,high-code,,0.532,,0.35,1.35,wall_rc
+C-6_moderate_flexure_rcwall,4.0,concrete,Wall,53.2,high-code,,0.532,,0.35,1.35,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,10.0,pre-code,,0.1,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,10.0,pre-code,,0.1,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,26.7,pre-code,,0.267,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,26.7,pre-code,,0.267,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,27.7,pre-code,,0.27699999999999997,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,27.7,pre-code,,0.27699999999999997,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,39.6,pre-code,,0.396,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,39.6,pre-code,,0.396,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,41.6,pre-code,,0.41600000000000004,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,41.6,pre-code,,0.41600000000000004,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,58.8,pre-code,,0.588,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,58.8,pre-code,,0.588,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,76.4,pre-code,,0.764,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,76.4,pre-code,,0.764,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,10.0,low-code,,0.1,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,10.0,low-code,,0.1,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,26.7,low-code,,0.267,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,26.7,low-code,,0.267,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,27.7,low-code,,0.27699999999999997,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,27.7,low-code,,0.27699999999999997,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,39.6,low-code,,0.396,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,39.6,low-code,,0.396,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,41.6,low-code,,0.41600000000000004,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,41.6,low-code,,0.41600000000000004,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,58.8,low-code,,0.588,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,58.8,low-code,,0.588,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,3.0,concrete,Wall,76.4,low-code,,0.764,,0.35,0.95,wall_rc
+C-7_low_flexure_rcwall,4.0,concrete,Wall,76.4,low-code,,0.764,,0.35,0.95,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,10.0,moderate-code,,0.1,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,10.0,moderate-code,,0.1,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,10.9,moderate-code,,0.109,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,10.9,moderate-code,,0.109,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,13.3,moderate-code,,0.133,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,13.3,moderate-code,,0.133,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,13.8,moderate-code,,0.138,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,13.8,moderate-code,,0.138,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,22.4,moderate-code,,0.22399999999999998,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,22.4,moderate-code,,0.22399999999999998,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,34.8,moderate-code,,0.348,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,34.8,moderate-code,,0.348,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,26.6,moderate-code,,0.266,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,26.6,moderate-code,,0.266,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,10.0,high-code,,0.1,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,10.0,high-code,,0.1,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,10.9,high-code,,0.109,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,10.9,high-code,,0.109,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,13.3,high-code,,0.133,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,13.3,high-code,,0.133,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,13.8,high-code,,0.138,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,13.8,high-code,,0.138,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,22.4,high-code,,0.22399999999999998,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,22.4,high-code,,0.22399999999999998,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,34.8,high-code,,0.348,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,34.8,high-code,,0.348,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,3.0,concrete,Wall,26.6,high-code,,0.266,,0.35,1.85,wall_rc
+C-8_high_flexure_rcwall,4.0,concrete,Wall,26.6,high-code,,0.266,,0.35,1.85,wall_rc
+M-1_sliding_masonry,1.0,masonry,Wall,10.0,pre-code,,0.1,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.2,pre-code,,0.102,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,12.6,pre-code,,0.126,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,25.7,pre-code,,0.257,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,21.1,pre-code,,0.21100000000000002,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,32.9,pre-code,,0.32899999999999996,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,49.7,pre-code,,0.49700000000000005,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.0,low-code,,0.1,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.2,low-code,,0.102,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,12.6,low-code,,0.126,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,25.7,low-code,,0.257,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,21.1,low-code,,0.21100000000000002,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,32.9,low-code,,0.32899999999999996,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,49.7,low-code,,0.49700000000000005,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.0,moderate-code,,0.1,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.2,moderate-code,,0.102,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,12.6,moderate-code,,0.126,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,25.7,moderate-code,,0.257,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,21.1,moderate-code,,0.21100000000000002,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,32.9,moderate-code,,0.32899999999999996,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,49.7,moderate-code,,0.49700000000000005,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.0,high-code,,0.1,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,10.2,high-code,,0.102,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,12.6,high-code,,0.126,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,25.7,high-code,,0.257,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,21.1,high-code,,0.21100000000000002,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,32.9,high-code,,0.32899999999999996,,0.1,1.5,wall_masonry
+M-1_sliding_masonry,1.0,masonry,Wall,49.7,high-code,,0.49700000000000005,,0.1,1.5,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,10.0,pre-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,10.0,pre-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,18.9,pre-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,18.9,pre-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,22.3,pre-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,22.3,pre-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,34.3,pre-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,34.3,pre-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,35.1,pre-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,35.1,pre-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,48.8,pre-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,48.8,pre-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,66.2,pre-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,66.2,pre-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,10.0,low-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,10.0,low-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,18.9,low-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,18.9,low-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,22.3,low-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,22.3,low-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,34.3,low-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,34.3,low-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,35.1,low-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,35.1,low-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,48.8,low-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,48.8,low-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,66.2,low-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,66.2,low-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,10.0,moderate-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,10.0,moderate-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,18.9,moderate-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,18.9,moderate-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,22.3,moderate-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,22.3,moderate-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,34.3,moderate-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,34.3,moderate-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,35.1,moderate-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,35.1,moderate-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,48.8,moderate-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,48.8,moderate-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,66.2,moderate-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,66.2,moderate-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,10.0,high-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,10.0,high-code,,0.1,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,18.9,high-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,18.9,high-code,,0.18899999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,22.3,high-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,22.3,high-code,,0.223,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,34.3,high-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,34.3,high-code,,0.34299999999999997,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,35.1,high-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,35.1,high-code,,0.35100000000000003,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,48.8,high-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,48.8,high-code,,0.488,,0.25,0.75,wall_masonry
+M-3_shear_masonry,1.0,masonry,Wall,66.2,high-code,,0.662,,0.25,0.75,wall_masonry
+M-3_shear_masonry,2.0,masonry,Wall,66.2,high-code,,0.662,,0.25,0.75,wall_masonry
+M-4_high_ciw,1.0,masonry,Wall,10.0,high-code,,0.1,,0.1,1.2,wall_infill
+M-4_high_ciw,2.0,masonry,Wall,10.0,high-code,,0.1,,0.1,1.2,wall_infill
+M-4_high_ciw,3.0,masonry,Wall,10.0,high-code,,0.1,,0.1,1.2,wall_infill
+M-4_high_ciw,4.0,masonry,Wall,10.0,high-code,,0.1,,0.1,1.2,wall_infill
+M-4_high_ciw,1.0,masonry,Wall,16.4,high-code,,0.16399999999999998,,0.1,1.2,wall_infill
+M-4_high_ciw,2.0,masonry,Wall,16.4,high-code,,0.16399999999999998,,0.1,1.2,wall_infill
+M-4_high_ciw,3.0,masonry,Wall,16.4,high-code,,0.16399999999999998,,0.1,1.2,wall_infill
+M-4_high_ciw,4.0,masonry,Wall,16.4,high-code,,0.16399999999999998,,0.1,1.2,wall_infill
+M-4_high_ciw,1.0,masonry,Wall,20.5,high-code,,0.205,,0.1,1.2,wall_infill
+M-4_high_ciw,2.0,masonry,Wall,20.5,high-code,,0.205,,0.1,1.2,wall_infill
+M-4_high_ciw,3.0,masonry,Wall,20.5,high-code,,0.205,,0.1,1.2,wall_infill
+M-4_high_ciw,4.0,masonry,Wall,20.5,high-code,,0.205,,0.1,1.2,wall_infill
+M-4_high_ciw,1.0,masonry,Wall,32.6,high-code,,0.326,,0.1,1.2,wall_infill
+M-4_high_ciw,2.0,masonry,Wall,32.6,high-code,,0.326,,0.1,1.2,wall_infill
+M-4_high_ciw,3.0,masonry,Wall,32.6,high-code,,0.326,,0.1,1.2,wall_infill
+M-4_high_ciw,4.0,masonry,Wall,32.6,high-code,,0.326,,0.1,1.2,wall_infill
+M-4_high_ciw,1.0,masonry,Wall,46.7,high-code,,0.467,,0.1,1.2,wall_infill
+M-4_high_ciw,2.0,masonry,Wall,46.7,high-code,,0.467,,0.1,1.2,wall_infill
+M-4_high_ciw,3.0,masonry,Wall,46.7,high-code,,0.467,,0.1,1.2,wall_infill
+M-4_high_ciw,4.0,masonry,Wall,46.7,high-code,,0.467,,0.1,1.2,wall_infill
+M-5_moderate_ciw,1.0,masonry,Wall,10.0,moderate-code,,0.1,,0.1,0.8,wall_infill
+M-5_moderate_ciw,2.0,masonry,Wall,10.0,moderate-code,,0.1,,0.1,0.8,wall_infill
+M-5_moderate_ciw,3.0,masonry,Wall,10.0,moderate-code,,0.1,,0.1,0.8,wall_infill
+M-5_moderate_ciw,4.0,masonry,Wall,10.0,moderate-code,,0.1,,0.1,0.8,wall_infill
+M-5_moderate_ciw,1.0,masonry,Wall,21.2,moderate-code,,0.212,,0.1,0.8,wall_infill
+M-5_moderate_ciw,2.0,masonry,Wall,21.2,moderate-code,,0.212,,0.1,0.8,wall_infill
+M-5_moderate_ciw,3.0,masonry,Wall,21.2,moderate-code,,0.212,,0.1,0.8,wall_infill
+M-5_moderate_ciw,4.0,masonry,Wall,21.2,moderate-code,,0.212,,0.1,0.8,wall_infill
+M-5_moderate_ciw,1.0,masonry,Wall,25.5,moderate-code,,0.255,,0.1,0.8,wall_infill
+M-5_moderate_ciw,2.0,masonry,Wall,25.5,moderate-code,,0.255,,0.1,0.8,wall_infill
+M-5_moderate_ciw,3.0,masonry,Wall,25.5,moderate-code,,0.255,,0.1,0.8,wall_infill
+M-5_moderate_ciw,4.0,masonry,Wall,25.5,moderate-code,,0.255,,0.1,0.8,wall_infill
+M-5_moderate_ciw,1.0,masonry,Wall,36.7,moderate-code,,0.36700000000000005,,0.1,0.8,wall_infill
+M-5_moderate_ciw,2.0,masonry,Wall,36.7,moderate-code,,0.36700000000000005,,0.1,0.8,wall_infill
+M-5_moderate_ciw,3.0,masonry,Wall,36.7,moderate-code,,0.36700000000000005,,0.1,0.8,wall_infill
+M-5_moderate_ciw,4.0,masonry,Wall,36.7,moderate-code,,0.36700000000000005,,0.1,0.8,wall_infill
+M-5_moderate_ciw,1.0,masonry,Wall,52.4,moderate-code,,0.524,,0.1,0.8,wall_infill
+M-5_moderate_ciw,2.0,masonry,Wall,52.4,moderate-code,,0.524,,0.1,0.8,wall_infill
+M-5_moderate_ciw,3.0,masonry,Wall,52.4,moderate-code,,0.524,,0.1,0.8,wall_infill
+M-5_moderate_ciw,4.0,masonry,Wall,52.4,moderate-code,,0.524,,0.1,0.8,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,10.0,pre-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,10.0,pre-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,10.0,pre-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,10.0,pre-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,27.7,pre-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,27.7,pre-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,27.7,pre-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,27.7,pre-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,31.0,pre-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,31.0,pre-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,31.0,pre-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,31.0,pre-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,44.2,pre-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,44.2,pre-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,44.2,pre-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,44.2,pre-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,60.8,pre-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,60.8,pre-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,60.8,pre-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,60.8,pre-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,10.0,low-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,10.0,low-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,10.0,low-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,10.0,low-code,,0.1,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,27.7,low-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,27.7,low-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,27.7,low-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,27.7,low-code,,0.27699999999999997,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,31.0,low-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,31.0,low-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,31.0,low-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,31.0,low-code,,0.31,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,44.2,low-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,44.2,low-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,44.2,low-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,44.2,low-code,,0.442,,0.1,0.4,wall_infill
+M-6_low_ciw,1.0,masonry,Wall,60.8,low-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,2.0,masonry,Wall,60.8,low-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,3.0,masonry,Wall,60.8,low-code,,0.608,,0.1,0.4,wall_infill
+M-6_low_ciw,4.0,masonry,Wall,60.8,low-code,,0.608,,0.1,0.4,wall_infill
+R-1_lowar_rocking,1.0,masonry,Wall,10.0,pre-code,,0.1,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,11.0,pre-code,,0.11,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,13.0,pre-code,,0.13,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,24.6,pre-code,,0.24600000000000002,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,38.3,pre-code,,0.38299999999999995,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,10.0,low-code,,0.1,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,11.0,low-code,,0.11,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,13.0,low-code,,0.13,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,24.6,low-code,,0.24600000000000002,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,38.3,low-code,,0.38299999999999995,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,10.0,moderate-code,,0.1,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,11.0,moderate-code,,0.11,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,13.0,moderate-code,,0.13,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,24.6,moderate-code,,0.24600000000000002,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,38.3,moderate-code,,0.38299999999999995,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,10.0,high-code,,0.1,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,11.0,high-code,,0.11,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,13.0,high-code,,0.13,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,24.6,high-code,,0.24600000000000002,,0.1,10.0,wall_masonry
+R-1_lowar_rocking,1.0,masonry,Wall,38.3,high-code,,0.38299999999999995,,0.1,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,10.0,pre-code,,0.1,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,13.6,pre-code,,0.136,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,15.8,pre-code,,0.158,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,30.7,pre-code,,0.307,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,47.0,pre-code,,0.47,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,10.0,low-code,,0.1,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,13.6,low-code,,0.136,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,15.8,low-code,,0.158,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,30.7,low-code,,0.307,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,47.0,low-code,,0.47,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,10.0,moderate-code,,0.1,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,13.6,moderate-code,,0.136,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,15.8,moderate-code,,0.158,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,30.7,moderate-code,,0.307,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,47.0,moderate-code,,0.47,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,10.0,high-code,,0.1,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,13.6,high-code,,0.136,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,15.8,high-code,,0.158,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,30.7,high-code,,0.307,,0.3,10.0,wall_masonry
+R-2_medar_rocking,2.0,masonry,Wall,47.0,high-code,,0.47,,0.3,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,10.0,pre-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,10.0,pre-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,16.9,pre-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,16.9,pre-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,20.0,pre-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,20.0,pre-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,36.5,pre-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,36.5,pre-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,60.3,pre-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,60.3,pre-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,10.0,low-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,10.0,low-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,16.9,low-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,16.9,low-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,20.0,low-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,20.0,low-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,36.5,low-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,36.5,low-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,60.3,low-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,60.3,low-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,10.0,moderate-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,10.0,moderate-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,16.9,moderate-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,16.9,moderate-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,20.0,moderate-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,20.0,moderate-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,36.5,moderate-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,36.5,moderate-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,60.3,moderate-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,60.3,moderate-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,10.0,high-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,10.0,high-code,,0.1,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,16.9,high-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,16.9,high-code,,0.16899999999999998,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,20.0,high-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,20.0,high-code,,0.2,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,36.5,high-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,36.5,high-code,,0.365,,0.8,10.0,wall_masonry
+R-3_highar_rocking,3.0,masonry,Wall,60.3,high-code,,0.603,,0.8,10.0,wall_masonry
+R-3_highar_rocking,4.0,masonry,Wall,60.3,high-code,,0.603,,0.8,10.0,wall_masonry
+W-1_wood_shearwall,1.0,wood,Wall,10.0,pre-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.0,pre-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.5,pre-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.5,pre-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,12.5,pre-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,12.5,pre-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,6.9,pre-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,6.9,pre-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,15.1,pre-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,15.1,pre-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,21.7,pre-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,21.7,pre-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,37.2,pre-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,37.2,pre-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,18.3,pre-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,18.3,pre-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,29.2,pre-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,29.2,pre-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.0,low-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.0,low-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.5,low-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.5,low-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,12.5,low-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,12.5,low-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,6.9,low-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,6.9,low-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,15.1,low-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,15.1,low-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,21.7,low-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,21.7,low-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,37.2,low-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,37.2,low-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,18.3,low-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,18.3,low-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,29.2,low-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,29.2,low-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.0,moderate-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.0,moderate-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.5,moderate-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.5,moderate-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,12.5,moderate-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,12.5,moderate-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,6.9,moderate-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,6.9,moderate-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,15.1,moderate-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,15.1,moderate-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,21.7,moderate-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,21.7,moderate-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,37.2,moderate-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,37.2,moderate-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,18.3,moderate-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,18.3,moderate-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,29.2,moderate-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,29.2,moderate-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.0,high-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.0,high-code,,0.1,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,10.5,high-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,10.5,high-code,,0.105,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,12.5,high-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,12.5,high-code,,0.125,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,6.9,high-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,6.9,high-code,,0.069,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,15.1,high-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,15.1,high-code,,0.151,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,21.7,high-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,21.7,high-code,,0.217,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,37.2,high-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,37.2,high-code,,0.37200000000000005,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,18.3,high-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,18.3,high-code,,0.183,,1.0,3.0,wall_wood
+W-1_wood_shearwall,1.0,wood,Wall,29.2,high-code,,0.292,,1.0,3.0,wall_wood
+W-1_wood_shearwall,2.0,wood,Wall,29.2,high-code,,0.292,,1.0,3.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,10.0,pre-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,10.0,pre-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,11.1,pre-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,11.1,pre-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,13.2,pre-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,13.2,pre-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,7.5,pre-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,7.5,pre-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,15.1,pre-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,15.1,pre-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,22.7,pre-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,22.7,pre-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,38.7,pre-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,38.7,pre-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,19.0,pre-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,19.0,pre-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,29.2,pre-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,29.2,pre-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,10.0,low-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,10.0,low-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,11.1,low-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,11.1,low-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,13.2,low-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,13.2,low-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,7.5,low-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,7.5,low-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,15.1,low-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,15.1,low-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,22.7,low-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,22.7,low-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,38.7,low-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,38.7,low-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,19.0,low-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,19.0,low-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,29.2,low-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,29.2,low-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,10.0,moderate-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,10.0,moderate-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,11.1,moderate-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,11.1,moderate-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,13.2,moderate-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,13.2,moderate-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,7.5,moderate-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,7.5,moderate-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,15.1,moderate-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,15.1,moderate-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,22.7,moderate-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,22.7,moderate-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,38.7,moderate-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,38.7,moderate-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,19.0,moderate-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,19.0,moderate-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,29.2,moderate-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,29.2,moderate-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,10.0,high-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,10.0,high-code,,0.1,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,11.1,high-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,11.1,high-code,,0.111,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,13.2,high-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,13.2,high-code,,0.132,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,7.5,high-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,7.5,high-code,,0.075,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,15.1,high-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,15.1,high-code,,0.151,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,22.7,high-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,22.7,high-code,,0.22699999999999998,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,38.7,high-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,38.7,high-code,,0.387,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,19.0,high-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,19.0,high-code,,0.19,,1.0,2.0,wall_wood
+W-2_wood_shearwall,1.0,wood,Wall,29.2,high-code,,0.292,,1.0,2.0,wall_wood
+W-2_wood_shearwall,2.0,wood,Wall,29.2,high-code,,0.292,,1.0,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,10.0,pre-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,10.0,pre-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,8.2,pre-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,8.2,pre-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,9.8,pre-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,9.8,pre-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,6.1,pre-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,6.1,pre-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,22.7,pre-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,22.7,pre-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,17.6,pre-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,17.6,pre-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,29.0,pre-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,29.0,pre-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,13.5,pre-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,13.5,pre-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,43.8,pre-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,43.8,pre-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,10.0,low-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,10.0,low-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,8.2,low-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,8.2,low-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,9.8,low-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,9.8,low-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,6.1,low-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,6.1,low-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,22.7,low-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,22.7,low-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,17.6,low-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,17.6,low-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,29.0,low-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,29.0,low-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,13.5,low-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,13.5,low-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,43.8,low-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,43.8,low-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,10.0,moderate-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,10.0,moderate-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,8.2,moderate-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,8.2,moderate-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,9.8,moderate-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,9.8,moderate-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,6.1,moderate-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,6.1,moderate-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,22.7,moderate-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,22.7,moderate-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,17.6,moderate-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,17.6,moderate-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,29.0,moderate-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,29.0,moderate-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,13.5,moderate-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,13.5,moderate-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,43.8,moderate-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,43.8,moderate-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,10.0,high-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,10.0,high-code,,0.1,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,8.2,high-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,8.2,high-code,,0.08199999999999999,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,9.8,high-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,9.8,high-code,,0.098,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,6.1,high-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,6.1,high-code,,0.061,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,22.7,high-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,22.7,high-code,,0.22699999999999998,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,17.6,high-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,17.6,high-code,,0.17600000000000002,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,29.0,high-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,29.0,high-code,,0.29,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,13.5,high-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,13.5,high-code,,0.135,,0.5,2.0,wall_wood
+W-3_wood_shearwall,1.0,wood,Wall,43.8,high-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-3_wood_shearwall,2.0,wood,Wall,43.8,high-code,,0.43799999999999994,,0.5,2.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,10.0,pre-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,10.0,pre-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.1,pre-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.1,pre-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.6,pre-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.6,pre-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,8.0,pre-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,8.0,pre-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,29.8,pre-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,29.8,pre-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,44.9,pre-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,44.9,pre-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,19.8,pre-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,19.8,pre-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,10.0,low-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,10.0,low-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.1,low-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.1,low-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.6,low-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.6,low-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,8.0,low-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,8.0,low-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,29.8,low-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,29.8,low-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,44.9,low-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,44.9,low-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,19.8,low-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,19.8,low-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,10.0,moderate-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,10.0,moderate-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.1,moderate-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.1,moderate-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.6,moderate-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.6,moderate-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,8.0,moderate-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,8.0,moderate-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,29.8,moderate-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,29.8,moderate-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,44.9,moderate-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,44.9,moderate-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,19.8,moderate-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,19.8,moderate-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,10.0,high-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,10.0,high-code,,0.1,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.1,high-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.1,high-code,,0.131,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,13.6,high-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,13.6,high-code,,0.136,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,8.0,high-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,8.0,high-code,,0.08,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,29.8,high-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,29.8,high-code,,0.298,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,44.9,high-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,44.9,high-code,,0.449,,1.0,10.0,wall_wood
+W-4_wood_shearwall,1.0,wood,Wall,19.8,high-code,,0.198,,1.0,10.0,wall_wood
+W-4_wood_shearwall,2.0,wood,Wall,19.8,high-code,,0.198,,1.0,10.0,wall_wood
+S-4_moderate_sbf,1.0,steel,Braced frame,10.0,moderate-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,10.0,moderate-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,10.0,moderate-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,10.0,moderate-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,9.7,moderate-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,9.7,moderate-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,9.7,moderate-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,9.7,moderate-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,11.2,moderate-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,11.2,moderate-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,11.2,moderate-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,11.2,moderate-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,19.8,moderate-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,19.8,moderate-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,19.8,moderate-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,19.8,moderate-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,19.2,moderate-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,19.2,moderate-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,19.2,moderate-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,19.2,moderate-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,28.4,moderate-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,28.4,moderate-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,28.4,moderate-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,28.4,moderate-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,38.2,moderate-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,38.2,moderate-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,38.2,moderate-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,38.2,moderate-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,10.0,high-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,10.0,high-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,10.0,high-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,10.0,high-code,,0.1,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,9.7,high-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,9.7,high-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,9.7,high-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,9.7,high-code,,0.09699999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,11.2,high-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,11.2,high-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,11.2,high-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,11.2,high-code,,0.11199999999999999,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,19.8,high-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,19.8,high-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,19.8,high-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,19.8,high-code,,0.198,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,19.2,high-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,19.2,high-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,19.2,high-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,19.2,high-code,,0.192,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,28.4,high-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,28.4,high-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,28.4,high-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,28.4,high-code,,0.284,,0.3,3.5,bf_steel
+S-4_moderate_sbf,1.0,steel,Braced frame,38.2,high-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,2.0,steel,Braced frame,38.2,high-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,3.0,steel,Braced frame,38.2,high-code,,0.382,,0.3,3.5,bf_steel
+S-4_moderate_sbf,4.0,steel,Braced frame,38.2,high-code,,0.382,,0.3,3.5,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,10.0,low-code,,0.1,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,10.0,low-code,,0.1,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,10.0,low-code,,0.1,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,10.0,low-code,,0.1,,0.3,2.0,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,9.7,low-code,,0.09699999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,9.7,low-code,,0.09699999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,9.7,low-code,,0.09699999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,9.7,low-code,,0.09699999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,11.2,low-code,,0.11199999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,11.2,low-code,,0.11199999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,11.2,low-code,,0.11199999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,11.2,low-code,,0.11199999999999999,,0.3,2.0,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,19.8,low-code,,0.198,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,19.8,low-code,,0.198,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,19.8,low-code,,0.198,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,19.8,low-code,,0.198,,0.3,2.0,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,19.2,low-code,,0.192,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,19.2,low-code,,0.192,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,19.2,low-code,,0.192,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,19.2,low-code,,0.192,,0.3,2.0,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,28.4,low-code,,0.284,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,28.4,low-code,,0.284,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,28.4,low-code,,0.284,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,28.4,low-code,,0.284,,0.3,2.0,bf_steel
+S-5_low_sbf,1.0,steel,Braced frame,38.2,low-code,,0.382,,0.3,2.0,bf_steel
+S-5_low_sbf,2.0,steel,Braced frame,38.2,low-code,,0.382,,0.3,2.0,bf_steel
+S-5_low_sbf,3.0,steel,Braced frame,38.2,low-code,,0.382,,0.3,2.0,bf_steel
+S-5_low_sbf,4.0,steel,Braced frame,38.2,low-code,,0.382,,0.3,2.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,10.0,pre-code,,0.1,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,10.0,pre-code,,0.1,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,10.0,pre-code,,0.1,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,10.0,pre-code,,0.1,,0.3,1.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,9.7,pre-code,,0.09699999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,9.7,pre-code,,0.09699999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,9.7,pre-code,,0.09699999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,9.7,pre-code,,0.09699999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,11.2,pre-code,,0.11199999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,11.2,pre-code,,0.11199999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,11.2,pre-code,,0.11199999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,11.2,pre-code,,0.11199999999999999,,0.3,1.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,19.8,pre-code,,0.198,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,19.8,pre-code,,0.198,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,19.8,pre-code,,0.198,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,19.8,pre-code,,0.198,,0.3,1.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,19.2,pre-code,,0.192,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,19.2,pre-code,,0.192,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,19.2,pre-code,,0.192,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,19.2,pre-code,,0.192,,0.3,1.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,28.4,pre-code,,0.284,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,28.4,pre-code,,0.284,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,28.4,pre-code,,0.284,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,28.4,pre-code,,0.284,,0.3,1.0,bf_steel
+S-6_pre_sbf,1.0,steel,Braced frame,38.2,pre-code,,0.382,,0.3,1.0,bf_steel
+S-6_pre_sbf,2.0,steel,Braced frame,38.2,pre-code,,0.382,,0.3,1.0,bf_steel
+S-6_pre_sbf,3.0,steel,Braced frame,38.2,pre-code,,0.382,,0.3,1.0,bf_steel
+S-6_pre_sbf,4.0,steel,Braced frame,38.2,pre-code,,0.382,,0.3,1.0,bf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),10.0,moderate-code,,0.1,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),10.0,moderate-code,,0.1,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),10.0,moderate-code,,0.1,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),10.0,moderate-code,,0.1,,1.0,4.0,mf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),14.4,moderate-code,,0.14400000000000002,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),14.4,moderate-code,,0.14400000000000002,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),14.4,moderate-code,,0.14400000000000002,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),14.4,moderate-code,,0.14400000000000002,,1.0,4.0,mf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),16.4,moderate-code,,0.16399999999999998,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),16.4,moderate-code,,0.16399999999999998,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),16.4,moderate-code,,0.16399999999999998,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),16.4,moderate-code,,0.16399999999999998,,1.0,4.0,mf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),14.7,moderate-code,,0.147,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),14.7,moderate-code,,0.147,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),14.7,moderate-code,,0.147,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),14.7,moderate-code,,0.147,,1.0,4.0,mf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),30.6,moderate-code,,0.306,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),30.6,moderate-code,,0.306,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),30.6,moderate-code,,0.306,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),30.6,moderate-code,,0.306,,1.0,4.0,mf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),40.4,moderate-code,,0.40399999999999997,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),40.4,moderate-code,,0.40399999999999997,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),40.4,moderate-code,,0.40399999999999997,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),40.4,moderate-code,,0.40399999999999997,,1.0,4.0,mf_steel
+S-8_moderate_smf,1.0,steel,Moment frame (steel),28.4,moderate-code,,0.284,,1.0,4.0,mf_steel
+S-8_moderate_smf,2.0,steel,Moment frame (steel),28.4,moderate-code,,0.284,,1.0,4.0,mf_steel
+S-8_moderate_smf,3.0,steel,Moment frame (steel),28.4,moderate-code,,0.284,,1.0,4.0,mf_steel
+S-8_moderate_smf,4.0,steel,Moment frame (steel),28.4,moderate-code,,0.284,,1.0,4.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),10.0,high-code,,0.1,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),10.0,high-code,,0.1,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),10.0,high-code,,0.1,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),10.0,high-code,,0.1,,1.0,6.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),14.4,high-code,,0.14400000000000002,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),14.4,high-code,,0.14400000000000002,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),14.4,high-code,,0.14400000000000002,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),14.4,high-code,,0.14400000000000002,,1.0,6.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),16.4,high-code,,0.16399999999999998,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),16.4,high-code,,0.16399999999999998,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),16.4,high-code,,0.16399999999999998,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),16.4,high-code,,0.16399999999999998,,1.0,6.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),14.7,high-code,,0.147,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),14.7,high-code,,0.147,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),14.7,high-code,,0.147,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),14.7,high-code,,0.147,,1.0,6.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),30.6,high-code,,0.306,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),30.6,high-code,,0.306,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),30.6,high-code,,0.306,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),30.6,high-code,,0.306,,1.0,6.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),40.4,high-code,,0.40399999999999997,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),40.4,high-code,,0.40399999999999997,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),40.4,high-code,,0.40399999999999997,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),40.4,high-code,,0.40399999999999997,,1.0,6.0,mf_steel
+S-9_ductile_smf,1.0,steel,Moment frame (steel),28.4,high-code,,0.284,,1.0,6.0,mf_steel
+S-9_ductile_smf,2.0,steel,Moment frame (steel),28.4,high-code,,0.284,,1.0,6.0,mf_steel
+S-9_ductile_smf,3.0,steel,Moment frame (steel),28.4,high-code,,0.284,,1.0,6.0,mf_steel
+S-9_ductile_smf,4.0,steel,Moment frame (steel),28.4,high-code,,0.284,,1.0,6.0,mf_steel
